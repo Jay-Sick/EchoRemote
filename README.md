@@ -1,5 +1,9 @@
 # Echo Remote
 
+<p align="center">
+  <img src="EchoRemote.jpg" alt="Echo Remote running on an Amazon Echo Show 5" width="700">
+</p>
+
 **An always-on music display for a repurposed Amazon Echo Show 5.**
 
 Echo Remote is an Android app that turns a 2019 Amazon Echo Show 5 running LineageOS 18.1 (Android 11) into a dedicated Bluetooth speaker display. When a phone streams music to the Echo, the app shows what's playing: title, artist, album, album art, a live progress bar and a clock. It also has playback and volume controls you can use from the touchscreen.
